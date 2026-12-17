@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T18:59:51+00:00",
+  "checked_at": "2026-12-17T23:37:51+00:00",
   "config": {
     "origin": "DUB",
     "destination": "MAA",
@@ -11,15 +11,15 @@
     "depart_to": "2027-02-26"
   },
   "summary": {
-    "best": 602,
-    "auh": 602,
+    "best": 590,
+    "auh": 616,
     "best_low": 571,
     "auh_low": 571,
-    "runs": 76,
+    "runs": 77,
     "failed_pairs": [
-      "2027-02-20->2027-03-04",
       "2027-02-20->2027-03-05",
       "2027-02-20->2027-03-06",
+      "2027-02-20->2027-03-07",
       "2027-02-20->2027-03-08",
       "2027-02-21->2027-03-05",
       "2027-02-21->2027-03-06",
@@ -31,11 +31,10 @@
       "2027-02-22->2027-03-08",
       "2027-02-22->2027-03-09",
       "2027-02-22->2027-03-10",
-      "2027-02-23->2027-03-07",
       "2027-02-23->2027-03-08",
       "2027-02-23->2027-03-09",
-      "2027-02-23->2027-03-10",
       "2027-02-23->2027-03-11",
+      "2027-02-24->2027-03-08",
       "2027-02-24->2027-03-09",
       "2027-02-24->2027-03-10",
       "2027-02-24->2027-03-11",
@@ -43,9 +42,11 @@
       "2027-02-25->2027-03-09",
       "2027-02-25->2027-03-10",
       "2027-02-25->2027-03-11",
+      "2027-02-25->2027-03-12",
       "2027-02-25->2027-03-13",
       "2027-02-26->2027-03-10",
       "2027-02-26->2027-03-11",
+      "2027-02-26->2027-03-12",
       "2027-02-26->2027-03-13",
       "2027-02-26->2027-03-14"
     ]
@@ -101,21 +102,6 @@
           "flight_minutes": 695
         },
         {
-          "price": 626,
-          "airlines": [
-            "Aer Lingus",
-            "British Airways"
-          ],
-          "path": [
-            "DUB",
-            "LHR",
-            "MAA"
-          ],
-          "depart": "2027-02-20 18:30",
-          "arrive": "2027-02-22 05:35",
-          "flight_minutes": 675
-        },
-        {
           "price": 642,
           "airlines": [
             "Emirates"
@@ -130,7 +116,7 @@
           "flight_minutes": 675
         },
         {
-          "price": 671,
+          "price": 661,
           "airlines": [
             "Aer Lingus",
             "British Airways"
@@ -140,12 +126,12 @@
             "LHR",
             "MAA"
           ],
-          "depart": "2027-02-20 10:00",
-          "arrive": "2027-02-21 05:35",
-          "flight_minutes": 680
+          "depart": "2027-02-20 18:30",
+          "arrive": "2027-02-22 05:35",
+          "flight_minutes": 675
         },
         {
-          "price": 672,
+          "price": 673,
           "airlines": [
             "Qatar Airways",
             "IndiGo"
@@ -158,11 +144,25 @@
           "depart": "2027-02-20 07:45",
           "arrive": "2027-02-21 02:15",
           "flight_minutes": 685
+        },
+        {
+          "price": 799,
+          "airlines": [
+            "Lufthansa"
+          ],
+          "path": [
+            "DUB",
+            "FRA",
+            "MAA"
+          ],
+          "depart": "2027-02-20 05:10",
+          "arrive": "2027-02-21 00:05",
+          "flight_minutes": 680
         }
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDQoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDQoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": true,
+      "stale": false,
       "low": 586,
       "high": 653,
       "change": 0
@@ -501,7 +501,7 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDcoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDcoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 591,
       "high": 666,
       "change": 0
@@ -1743,48 +1743,21 @@
       "depart": "2027-02-23",
       "return": "2027-03-07",
       "best": {
-        "price": 622,
+        "price": 626,
         "airlines": [
-          "Etihad"
+          "British Airways"
         ],
         "path": [
           "DUB",
-          "AUH",
+          "LHR",
           "MAA"
         ],
-        "depart": "2027-02-23 08:05",
-        "arrive": "2027-02-24 02:35",
-        "flight_minutes": 690
+        "depart": "2027-02-23 16:20",
+        "arrive": "2027-02-25 05:35",
+        "flight_minutes": 680
       },
-      "auh": {
-        "price": 622,
-        "airlines": [
-          "Etihad"
-        ],
-        "path": [
-          "DUB",
-          "AUH",
-          "MAA"
-        ],
-        "depart": "2027-02-23 08:05",
-        "arrive": "2027-02-24 02:35",
-        "flight_minutes": 690
-      },
+      "auh": null,
       "options": [
-        {
-          "price": 622,
-          "airlines": [
-            "Etihad"
-          ],
-          "path": [
-            "DUB",
-            "AUH",
-            "MAA"
-          ],
-          "depart": "2027-02-23 08:05",
-          "arrive": "2027-02-24 02:35",
-          "flight_minutes": 690
-        },
         {
           "price": 626,
           "airlines": [
@@ -1814,7 +1787,7 @@
           "flight_minutes": 675
         },
         {
-          "price": 672,
+          "price": 673,
           "airlines": [
             "Qatar Airways",
             "IndiGo"
@@ -1841,14 +1814,28 @@
           "depart": "2027-02-23 21:20",
           "arrive": "2027-02-25 02:30",
           "flight_minutes": 670
+        },
+        {
+          "price": 803,
+          "airlines": [
+            "British Airways"
+          ],
+          "path": [
+            "DUB",
+            "LHR",
+            "MAA"
+          ],
+          "depart": "2027-02-23 11:00",
+          "arrive": "2027-02-24 05:35",
+          "flight_minutes": 685
         }
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjMoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDcoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GiESCjIwMjctMDItMjMoAWoFEgNEVUJyBRIDTUFBegNBVUgaIRIKMjAyNy0wMy0wNygBagUSA01BQXIFEgNEVUJ6A0FVSEIBAUgBmAEB&hl=en&curr=EUR",
-      "stale": true,
+      "stale": false,
       "low": 591,
       "high": 650,
-      "change": 0
+      "change": 4
     },
     {
       "depart": "2027-02-23",
@@ -2091,7 +2078,20 @@
         "arrive": "2027-02-25 05:35",
         "flight_minutes": 680
       },
-      "auh": null,
+      "auh": {
+        "price": 616,
+        "airlines": [
+          "Etihad"
+        ],
+        "path": [
+          "DUB",
+          "AUH",
+          "MAA"
+        ],
+        "depart": "2027-02-23 08:05",
+        "arrive": "2027-02-24 02:35",
+        "flight_minutes": 690
+      },
       "options": [
         {
           "price": 590,
@@ -2106,6 +2106,20 @@
           "depart": "2027-02-23 16:20",
           "arrive": "2027-02-25 05:35",
           "flight_minutes": 680
+        },
+        {
+          "price": 616,
+          "airlines": [
+            "Etihad"
+          ],
+          "path": [
+            "DUB",
+            "AUH",
+            "MAA"
+          ],
+          "depart": "2027-02-23 08:05",
+          "arrive": "2027-02-24 02:35",
+          "flight_minutes": 690
         },
         {
           "price": 617,
@@ -2136,37 +2150,23 @@
           "flight_minutes": 675
         },
         {
-          "price": 709,
+          "price": 641,
           "airlines": [
-            "Lufthansa"
+            "Qatar Airways"
           ],
           "path": [
             "DUB",
-            "FRA",
+            "DOH",
             "MAA"
           ],
-          "depart": "2027-02-23 05:10",
-          "arrive": "2027-02-24 00:05",
-          "flight_minutes": 680
-        },
-        {
-          "price": 803,
-          "airlines": [
-            "British Airways"
-          ],
-          "path": [
-            "DUB",
-            "LHR",
-            "MAA"
-          ],
-          "depart": "2027-02-23 11:00",
-          "arrive": "2027-02-24 05:35",
-          "flight_minutes": 685
+          "depart": "2027-02-23 21:20",
+          "arrive": "2027-02-25 02:30",
+          "flight_minutes": 670
         }
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjMoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTAoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GiESCjIwMjctMDItMjMoAWoFEgNEVUJyBRIDTUFBegNBVUgaIRIKMjAyNy0wMy0xMCgBagUSA01BQXIFEgNEVUJ6A0FVSEIBAUgBmAEB&hl=en&curr=EUR",
-      "stale": true,
+      "stale": false,
       "low": 585,
       "high": 654,
       "change": 0
@@ -2391,7 +2391,7 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjQoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDgoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjQoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDgoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 571,
       "high": 635,
       "change": 0
@@ -3186,7 +3186,7 @@
       "options": [],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjUoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTIoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GiESCjIwMjctMDItMjUoAWoFEgNEVUJyBRIDTUFBegNBVUgaIRIKMjAyNy0wMy0xMigBagUSA01BQXIFEgNEVUJ6A0FVSEIBAUgBmAEB&hl=en&curr=EUR",
-      "stale": false
+      "stale": true
     },
     {
       "depart": "2027-02-25",
@@ -3626,7 +3626,7 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTIoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTIoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 586,
       "high": 1073,
       "change": 0
