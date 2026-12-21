@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T05:38:18+00:00",
+  "checked_at": "2026-12-21T23:00:10+00:00",
   "config": {
     "origin": "DUB",
     "destination": "MAA",
@@ -12,22 +12,21 @@
   },
   "summary": {
     "best": 603,
-    "auh": 619,
+    "auh": 611,
     "best_low": 571,
     "auh_low": 571,
-    "runs": 87,
+    "runs": 88,
     "failed_pairs": [
-      "2027-02-20->2027-03-04",
       "2027-02-20->2027-03-05",
       "2027-02-20->2027-03-06",
       "2027-02-20->2027-03-07",
       "2027-02-20->2027-03-08",
       "2027-02-21->2027-03-05",
       "2027-02-21->2027-03-06",
+      "2027-02-21->2027-03-07",
       "2027-02-21->2027-03-08",
       "2027-02-21->2027-03-09",
       "2027-02-22->2027-03-06",
-      "2027-02-22->2027-03-07",
       "2027-02-22->2027-03-08",
       "2027-02-22->2027-03-09",
       "2027-02-22->2027-03-10",
@@ -58,22 +57,21 @@
       "depart": "2027-02-20",
       "return": "2027-03-04",
       "best": {
-        "price": 618,
+        "price": 603,
         "airlines": [
-          "Etihad",
-          "Akasa Air"
+          "Emirates"
         ],
         "path": [
           "DUB",
-          "AUH",
+          "DXB",
           "MAA"
         ],
-        "depart": "2027-02-20 08:05",
-        "arrive": "2027-02-21 15:00",
-        "flight_minutes": 695
+        "depart": "2027-02-20 20:50",
+        "arrive": "2027-02-21 20:10",
+        "flight_minutes": 675
       },
       "auh": {
-        "price": 618,
+        "price": 611,
         "airlines": [
           "Etihad",
           "Akasa Air"
@@ -89,22 +87,7 @@
       },
       "options": [
         {
-          "price": 618,
-          "airlines": [
-            "Etihad",
-            "Akasa Air"
-          ],
-          "path": [
-            "DUB",
-            "AUH",
-            "MAA"
-          ],
-          "depart": "2027-02-20 08:05",
-          "arrive": "2027-02-21 15:00",
-          "flight_minutes": 695
-        },
-        {
-          "price": 643,
+          "price": 603,
           "airlines": [
             "Emirates"
           ],
@@ -118,33 +101,19 @@
           "flight_minutes": 675
         },
         {
-          "price": 661,
+          "price": 611,
           "airlines": [
-            "Aer Lingus",
-            "British Airways"
+            "Etihad",
+            "Akasa Air"
           ],
           "path": [
             "DUB",
-            "LHR",
+            "AUH",
             "MAA"
           ],
-          "depart": "2027-02-20 18:30",
-          "arrive": "2027-02-22 05:35",
-          "flight_minutes": 675
-        },
-        {
-          "price": 667,
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "path": [
-            "DUB",
-            "DOH",
-            "MAA"
-          ],
-          "depart": "2027-02-20 21:20",
-          "arrive": "2027-02-22 02:30",
-          "flight_minutes": 670
+          "depart": "2027-02-20 08:05",
+          "arrive": "2027-02-21 15:00",
+          "flight_minutes": 695
         },
         {
           "price": 673,
@@ -160,14 +129,43 @@
           "depart": "2027-02-20 07:45",
           "arrive": "2027-02-21 02:15",
           "flight_minutes": 685
+        },
+        {
+          "price": 677,
+          "airlines": [
+            "Aer Lingus",
+            "British Airways"
+          ],
+          "path": [
+            "DUB",
+            "LHR",
+            "MAA"
+          ],
+          "depart": "2027-02-20 10:00",
+          "arrive": "2027-02-21 05:35",
+          "flight_minutes": 680
+        },
+        {
+          "price": 787,
+          "airlines": [
+            "Lufthansa"
+          ],
+          "path": [
+            "DUB",
+            "FRA",
+            "MAA"
+          ],
+          "depart": "2027-02-20 05:10",
+          "arrive": "2027-02-21 00:05",
+          "flight_minutes": 680
         }
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDQoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDQoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": true,
+      "stale": false,
       "low": 586,
       "high": 653,
-      "change": 0
+      "change": -15
     },
     {
       "depart": "2027-02-20",
@@ -928,10 +926,10 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjEoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDcoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjEoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDcoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 586,
       "high": 1068,
-      "change": -14
+      "change": 0
     },
     {
       "depart": "2027-02-21",
@@ -1277,25 +1275,23 @@
       "depart": "2027-02-22",
       "return": "2027-03-07",
       "best": {
-        "price": 607,
+        "price": 603,
         "airlines": [
-          "Etihad",
-          "Akasa Air"
+          "Emirates"
         ],
         "path": [
           "DUB",
-          "AUH",
+          "DXB",
           "MAA"
         ],
-        "depart": "2027-02-22 19:45",
-        "arrive": "2027-02-23 15:05",
-        "flight_minutes": 690
+        "depart": "2027-02-22 20:50",
+        "arrive": "2027-02-23 20:10",
+        "flight_minutes": 675
       },
       "auh": {
-        "price": 607,
+        "price": 612,
         "airlines": [
-          "Etihad",
-          "Akasa Air"
+          "Etihad"
         ],
         "path": [
           "DUB",
@@ -1303,27 +1299,12 @@
           "MAA"
         ],
         "depart": "2027-02-22 19:45",
-        "arrive": "2027-02-23 15:05",
-        "flight_minutes": 690
+        "arrive": "2027-02-23 19:50",
+        "flight_minutes": 685
       },
       "options": [
         {
-          "price": 607,
-          "airlines": [
-            "Etihad",
-            "Akasa Air"
-          ],
-          "path": [
-            "DUB",
-            "AUH",
-            "MAA"
-          ],
-          "depart": "2027-02-22 19:45",
-          "arrive": "2027-02-23 15:05",
-          "flight_minutes": 690
-        },
-        {
-          "price": 642,
+          "price": 603,
           "airlines": [
             "Emirates"
           ],
@@ -1337,7 +1318,21 @@
           "flight_minutes": 675
         },
         {
-          "price": 672,
+          "price": 612,
+          "airlines": [
+            "Etihad"
+          ],
+          "path": [
+            "DUB",
+            "AUH",
+            "MAA"
+          ],
+          "depart": "2027-02-22 19:45",
+          "arrive": "2027-02-23 19:50",
+          "flight_minutes": 685
+        },
+        {
+          "price": 673,
           "airlines": [
             "Qatar Airways",
             "IndiGo"
@@ -1366,7 +1361,7 @@
           "flight_minutes": 685
         },
         {
-          "price": 812,
+          "price": 985,
           "airlines": [
             "Lufthansa"
           ],
@@ -1382,10 +1377,10 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjIoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDcoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjIoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMDcoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": true,
+      "stale": false,
       "low": 577,
       "high": 637,
-      "change": 0
+      "change": -4
     },
     {
       "depart": "2027-02-22",
