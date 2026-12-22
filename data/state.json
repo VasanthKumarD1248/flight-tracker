@@ -1,14 +1,8 @@
 {
   "consecutive_failures": 0,
   "target": {
-    "best": {
-      "price": 578,
-      "at": "2026-12-22T15:52:14+00:00"
-    },
-    "auh": {
-      "price": 598,
-      "at": "2026-12-22T15:52:14+00:00"
-    }
+    "best": {},
+    "auh": {}
   },
   "last_summary": "2026-12-22"
 }
