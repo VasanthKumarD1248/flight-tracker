@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T19:30:12+00:00",
+  "checked_at": "2026-12-31T17:54:05+00:00",
   "config": {
     "origin": "DUB",
     "destination": "MAA",
@@ -11,11 +11,11 @@
     "depart_to": "2027-02-26"
   },
   "summary": {
-    "best": 593,
-    "auh": 593,
+    "best": 578,
+    "auh": 587,
     "best_low": 571,
     "auh_low": 571,
-    "runs": 103,
+    "runs": 104,
     "failed_pairs": [
       "2027-02-20->2027-03-04",
       "2027-02-20->2027-03-05",
@@ -44,9 +44,13 @@
       "2027-02-24->2027-03-12",
       "2027-02-25->2027-03-09",
       "2027-02-25->2027-03-10",
-      "2027-02-25->2027-03-11",
       "2027-02-25->2027-03-12",
-      "2027-02-25->2027-03-13"
+      "2027-02-25->2027-03-13",
+      "2027-02-26->2027-03-10",
+      "2027-02-26->2027-03-11",
+      "2027-02-26->2027-03-12",
+      "2027-02-26->2027-03-13",
+      "2027-02-26->2027-03-14"
     ]
   },
   "combos": [
@@ -2919,8 +2923,7 @@
       "auh": {
         "price": 587,
         "airlines": [
-          "Etihad",
-          "Akasa Air"
+          "Etihad"
         ],
         "path": [
           "DUB",
@@ -2928,8 +2931,8 @@
           "MAA"
         ],
         "depart": "2027-02-25 19:45",
-        "arrive": "2027-02-26 15:00",
-        "flight_minutes": 690
+        "arrive": "2027-02-26 19:50",
+        "flight_minutes": 685
       },
       "options": [
         {
@@ -2948,21 +2951,6 @@
         },
         {
           "price": 587,
-          "airlines": [
-            "Etihad",
-            "Akasa Air"
-          ],
-          "path": [
-            "DUB",
-            "AUH",
-            "MAA"
-          ],
-          "depart": "2027-02-25 19:45",
-          "arrive": "2027-02-26 15:00",
-          "flight_minutes": 690
-        },
-        {
-          "price": 610,
           "airlines": [
             "Etihad"
           ],
@@ -2990,23 +2978,38 @@
           "flight_minutes": 685
         },
         {
-          "price": 810,
+          "price": 840,
           "airlines": [
-            "Lufthansa"
+            "Qatar Airways",
+            "IndiGo"
           ],
           "path": [
             "DUB",
-            "FRA",
+            "DOH",
             "MAA"
           ],
-          "depart": "2027-02-25 05:10",
-          "arrive": "2027-02-26 00:05",
-          "flight_minutes": 680
+          "depart": "2027-02-25 07:45",
+          "arrive": "2027-02-26 02:15",
+          "flight_minutes": 685
+        },
+        {
+          "price": 840,
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "path": [
+            "DUB",
+            "DOH",
+            "MAA"
+          ],
+          "depart": "2027-02-25 07:45",
+          "arrive": "2027-02-26 02:30",
+          "flight_minutes": 675
         }
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjUoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTEoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjUoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTEoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": true,
+      "stale": false,
       "low": 572,
       "high": 774,
       "change": 0
@@ -3338,10 +3341,10 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTAoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTAoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 581,
       "high": 648,
-      "change": 4
+      "change": 0
     },
     {
       "depart": "2027-02-26",
@@ -3449,10 +3452,10 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTEoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTEoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 581,
       "high": 1063,
-      "change": 3
+      "change": 0
     },
     {
       "depart": "2027-02-26",
@@ -3561,10 +3564,10 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTIoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTIoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 586,
       "high": 1073,
-      "change": 3
+      "change": 0
     },
     {
       "depart": "2027-02-26",
@@ -3673,10 +3676,10 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTMoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTMoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 586,
       "high": 1068,
-      "change": 2
+      "change": 0
     },
     {
       "depart": "2027-02-26",
@@ -3785,10 +3788,10 @@
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTQoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
       "auh_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAWoFEgNEVUJyBRIDTUFBGhwSCjIwMjctMDMtMTQoAWoFEgNNQUFyBRIDRFVCQgEBSAGYAQE=&hl=en&curr=EUR",
-      "stale": false,
+      "stale": true,
       "low": 586,
       "high": 667,
-      "change": 3
+      "change": 0
     }
   ]
 }
